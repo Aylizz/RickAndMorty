@@ -13,4 +13,6 @@ interface CharacterRepository {
     suspend fun getCharacterById(characterId: Int): DataResult<Character, AppError>
 
     suspend fun getCharactersTotalInfo(): DataResult<Any, AppError>
+
+    }
 }

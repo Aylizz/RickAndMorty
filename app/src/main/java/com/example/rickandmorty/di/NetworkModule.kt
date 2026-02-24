@@ -19,7 +19,7 @@ val networkModule = module {
             encodeDefaults = false
             explicitNulls = false
         }
-        
+
         val dataModule = module {
             single { CharacterApiService(get(), get(named("baseUrl"))) }
             single<CharacterRepository> { CharacterRepositoryImpl(get()) }
